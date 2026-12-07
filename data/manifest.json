@@ -1,7 +1,7 @@
 {
-    "generated_at": "2026-11-23",
+    "generated_at": "2026-12-07",
     "cog_vintage": "2026",
-    "laposte_version": "2026-11",
+    "laposte_version": "2026-12",
     "tables": {
         "regions": {
             "rows": 18,
@@ -69,5 +69,5 @@
             ]
         }
     },
-    "builder_release": "4.1.4"
+    "builder_release": "4.1.5"
 }
