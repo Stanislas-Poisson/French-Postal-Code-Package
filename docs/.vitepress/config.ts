@@ -38,7 +38,7 @@ export default defineConfig({
       { label: 'Packagist', image: 'https://img.shields.io/packagist/v/stanislas-poisson/french-postal-code', href: 'https://packagist.org/packages/stanislas-poisson/french-postal-code' },
       { label: 'Release', image: 'https://img.shields.io/github/v/release/Stanislas-Poisson/French-Postal-Code-Package', href: `${project}/releases` },
       { label: 'License', image: 'https://img.shields.io/badge/license-MIT-blue.svg', href: `${project}/blob/main/LICENSE` },
-      { label: 'PHP', image: 'https://img.shields.io/badge/php-%3E%3D8.3-777bb4.svg?logo=php&logoColor=white', href: 'https://www.php.net' },
+      { label: 'PHP', image: 'https://img.shields.io/badge/php-%3E%3D8.4-777bb4.svg?logo=php&logoColor=white', href: 'https://www.php.net' },
     ],
     nav: [
       { text: 'Guide', link: '/guide/readme' },

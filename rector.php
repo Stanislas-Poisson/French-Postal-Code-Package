@@ -4,4 +4,4 @@ declare(strict_types=1);
 
 use StanislasPoisson\DevTools\Rector;
 
-return Rector::configure(__DIR__, php: '8.3', paths: ['src', 'tests', 'database']);
+return Rector::configure(__DIR__, php: '8.4', paths: ['src', 'tests', 'database']);
