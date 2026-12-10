@@ -44,7 +44,7 @@ final class DbalRowWriterTest extends TestCase
         $connection = $this->connection(new SQLitePlatform);
         $connection->method('fetchOne')->with('SELECT COUNT(*) FROM "french_cities"')->willReturn('42');
 
-        self::assertSame(42, (new DbalRowWriter($connection, 'french_'))->count('cities'));
+        self::assertSame(42, new DbalRowWriter($connection, 'french_')->count('cities'));
     }
 
     #[Test]
@@ -53,7 +53,7 @@ final class DbalRowWriterTest extends TestCase
         $connection = $this->connection(new SQLitePlatform);
         $connection->method('fetchOne')->willReturn(false);
 
-        self::assertSame(0, (new DbalRowWriter($connection, 'french_'))->count('cities'));
+        self::assertSame(0, new DbalRowWriter($connection, 'french_')->count('cities'));
     }
 
     #[Test]
@@ -62,7 +62,7 @@ final class DbalRowWriterTest extends TestCase
         $this->expectException(LogicException::class);
         $this->expectExceptionMessage('is not supported');
 
-        (new DbalRowWriter($this->connection(new SQLServerPlatform), 'french_'))->upsert('regions', [['id' => 1]], []);
+        new DbalRowWriter($this->connection(new SQLServerPlatform), 'french_')->upsert('regions', [['id' => 1]], []);
     }
 
     #[Test]
@@ -72,7 +72,7 @@ final class DbalRowWriterTest extends TestCase
         $connection->expects($this->once())->method('transactional')->willReturnCallback(static fn (callable $callback): mixed => $callback());
         $ran = false;
 
-        (new DbalRowWriter($connection, 'french_'))->transaction(static function () use (&$ran): void {
+        new DbalRowWriter($connection, 'french_')->transaction(static function () use (&$ran): void {
             $ran = true;
         });
 
@@ -89,7 +89,7 @@ final class DbalRowWriterTest extends TestCase
             [ParameterType::INTEGER, ParameterType::INTEGER, ParameterType::INTEGER],
         );
 
-        (new DbalRowWriter($connection, 'french_'))->linkReplacedCities([1 => 2, 3 => 4]);
+        new DbalRowWriter($connection, 'french_')->linkReplacedCities([1 => 2, 3 => 4]);
     }
 
     #[Test]
@@ -98,7 +98,7 @@ final class DbalRowWriterTest extends TestCase
         $connection = $this->connection(new SQLitePlatform);
         $connection->expects($this->never())->method('executeStatement');
 
-        (new DbalRowWriter($connection, 'french_'))->upsert('regions', [], ['code']);
+        new DbalRowWriter($connection, 'french_')->upsert('regions', [], ['code']);
     }
 
     #[Test]
@@ -112,7 +112,7 @@ final class DbalRowWriterTest extends TestCase
             [ParameterType::INTEGER, ParameterType::STRING, ParameterType::NULL, ParameterType::INTEGER, ParameterType::STRING, ParameterType::STRING],
         );
 
-        (new DbalRowWriter($connection, 'french_'))->upsert(
+        new DbalRowWriter($connection, 'french_')->upsert(
             'regions',
             [['id' => 1, 'code' => '01', 'valid_to' => null], ['id' => 2, 'code' => '02', 'valid_to' => '2026-01-01']],
             ['code', 'valid_to'],
