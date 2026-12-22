@@ -1,15 +1,5 @@
 {
   "preset": "laravel",
-  "finder": {
-    "exclude": [
-      ".docker",
-      ".github",
-      "bootstrap/cache",
-      "node_modules",
-      "public/vendor",
-      "storage"
-    ]
-  },
   "rules": {
     "new_with_parentheses": false,
     "single_line_empty_body": true,

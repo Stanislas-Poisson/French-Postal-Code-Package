@@ -17,3 +17,4 @@
 /phpstan-symfony.neon export-ignore
 /pint.json     export-ignore
 /.markdownlint.json export-ignore
+/.markdownlintignore export-ignore
