@@ -1,6 +1,6 @@
 // Generates what is not written by hand, so that it cannot drift from the code:
 //   docs/reference/        the public API: one page per class, interface, trait and enum, read from src/
-//   docs/guide/readme.md   the guide, copied from the README without its badges
+// The guide, in docs/guide/, is written by hand.
 // The PHP is parsed here (php-parser): no PHP and no Composer needed to build the site.
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
@@ -239,31 +239,4 @@ writeFileSync(
 )
 writeFileSync(join(docs, 'reference', 'sidebar.json'), JSON.stringify(items, null, 2))
 
-// The guide: the README without its badges. Its relative links point at the code.
-const readme = readFileSync(join(root, 'README.md'), 'utf8')
-const absolute = (target) => {
-  if (/^(https?:|mailto:|#|\/)/.test(target) || '' === repository) {
-    return target
-  }
-
-  let path = target.replace(/^\.\//, '').replace(/#.*$/, '')
-
-  if (!existsSync(join(root, path)) && existsSync(join(root, `${path}.md`))) {
-    path = `${path}.md`
-  }
-
-  return `${repository}${blobPath}${blob}/${path}`
-}
-
-const guide = readme
-  .split('\n')
-  .filter((line) => !/^\s*\[!\[|^\s*!\[|^\[[^\]]+\]:\s+https?:.*(badge|shields|img)/i.test(line))
-  .join('\n')
-  .replace(/\]\(([^)\s]+)\)/g, (_match, target) => `](${absolute(target)})`)
-  .replace(/^(\[[^\]]+\]:\s+)(\S+)/gm, (_match, label, target) => `${label}${absolute(target)}`)
-  .replace(/\n{3,}/g, '\n\n')
-  .trim()
-
-mkdirSync(join(docs, 'guide'), { recursive: true })
-writeFileSync(join(docs, 'guide', 'readme.md'), `${guide}\n`)
-console.log(`${items.length} pages of reference and the guide written`)
+console.log(`${items.length} pages of reference written`)

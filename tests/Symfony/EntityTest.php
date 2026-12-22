@@ -42,7 +42,7 @@ final class EntityTest extends SymfonyTestCase
         foreach ($rows as $row) {
             self::assertIsObject($row);
 
-            foreach ((new ReflectionClass($row))->getMethods(ReflectionMethod::IS_PUBLIC) as $method) {
+            foreach (new ReflectionClass($row)->getMethods(ReflectionMethod::IS_PUBLIC) as $method) {
                 if (1 === preg_match('/^(get|is)[A-Z]/', $method->getName()) && 0 === $method->getNumberOfRequiredParameters() && $method->getDeclaringClass()->getName() === $row::class || str_contains($row::class, '\Proxies\\')) {
                     $method->invoke($row);
                     $called++;

@@ -82,7 +82,7 @@ final class Dataset
      */
     public function manifest(): array
     {
-        return $this->manifest ??= (new ManifestReader())->read($this->directory);
+        return $this->manifest ??= new ManifestReader()->read($this->directory);
     }
 
     public function path(string $table): string
@@ -109,7 +109,7 @@ final class Dataset
     {
         $description = $this->describe($table);
 
-        yield from (new CsvRows())->rows($this->path($table), $table, $description['columns'], $description['rows']);
+        yield from new CsvRows()->rows($this->path($table), $table, $description['columns'], $description['rows']);
     }
 
     /**
@@ -129,7 +129,7 @@ final class Dataset
     {
         $this->describe($table);
 
-        return (new SchemaReader())->types($this->schemas, $table);
+        return new SchemaReader()->types($this->schemas, $table);
     }
 
     /**
