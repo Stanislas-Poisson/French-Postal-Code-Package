@@ -2,6 +2,8 @@
 
 # Not part of the package archive installed by Composer. The data and the sources are.
 /.github       export-ignore
+/assets        export-ignore
+/docs          export-ignore
 /tests         export-ignore
 /scripts       export-ignore
 /.editorconfig export-ignore

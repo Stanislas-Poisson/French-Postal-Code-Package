@@ -41,12 +41,22 @@ export default defineConfig({
       { label: 'PHP', image: 'https://img.shields.io/badge/php-%3E%3D8.4-777bb4.svg?logo=php&logoColor=white', href: 'https://www.php.net' },
     ],
     nav: [
-      { text: 'Guide', link: '/guide/readme' },
+      { text: 'Guide', link: '/guide/getting-started' },
       { text: 'Reference', link: '/reference/' },
       { text: 'GitHub', link: project },
     ],
     sidebar: [
-      { text: 'Guide', items: [{ text: 'Install and use', link: '/guide/readme' }] },
+      {
+        text: 'Guide',
+        items: [
+          { text: 'Getting started', link: '/guide/getting-started' },
+          { text: 'Laravel', link: '/guide/laravel' },
+          { text: 'Symfony', link: '/guide/symfony' },
+          { text: 'Without a framework', link: '/guide/without-framework' },
+          { text: 'Keeping a reference up to date', link: '/guide/keeping-references' },
+          { text: 'Data updates and versions', link: '/guide/data-and-versions' },
+        ],
+      },
       { text: 'Reference', link: '/reference/', items: reference },
     ],
     search: { provider: 'local' },
