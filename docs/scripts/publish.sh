@@ -79,8 +79,9 @@ done
 for tag in "${versions[@]}"; do
   echo "== documentation of $tag"
   mkdir -p "$work/$tag"
+  # Not git archive: it leaves out what .gitattributes marks export-ignore, and docs/ is.
   # shellcheck disable=SC2086
-  git archive "$tag" $archive_paths | tar -x -C "$work/$tag"
+  GIT_INDEX_FILE="$work/$tag.index" git --work-tree="$work/$tag" checkout "$tag" -- $archive_paths
 
   # What built it: the tag, and this pipeline.
   export CI_COMMIT_REF_NAME="$tag"
