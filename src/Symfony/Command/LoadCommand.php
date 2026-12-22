@@ -37,7 +37,7 @@ final class LoadCommand extends Command
         $chunk        = $input->getOption('chunk');
 
         $size         = is_numeric($chunk) ? max(1, (int) $chunk) : 1000;
-        $loadReport   = (new Loader($this->dataset, $this->rowWriter, new RowCaster, $size))->load(
+        $loadReport   = new Loader($this->dataset, $this->rowWriter, new RowCaster, $size)->load(
             static function (string $table, int $rows, int $added) use ($symfonyStyle): void {
                 $symfonyStyle->writeln(sprintf(' %-22s %d rows, %d added', $table, $rows, $added));
             },

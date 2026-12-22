@@ -80,7 +80,7 @@ abstract class SymfonyTestCase extends KernelTestCase
             throw new LogicException('The kernel service is missing.');
         }
 
-        $commandTester = new CommandTester((new Application($kernel))->find('french-postal-code:load'));
+        $commandTester = new CommandTester(new Application($kernel)->find('french-postal-code:load'));
         $commandTester->execute($options);
 
         return $commandTester;

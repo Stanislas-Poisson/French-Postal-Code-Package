@@ -35,7 +35,7 @@ final class LoadCommandTest extends SymfonyTestCase
     {
         $this->prepare();
         $temporaryDataset = TemporaryDataset::minimal();
-        (new Loader(new Dataset($temporaryDataset->directory, __DIR__ . '/../../schemas'), $this->rowWriter()))->load();
+        new Loader(new Dataset($temporaryDataset->directory, __DIR__ . '/../../schemas'), $this->rowWriter())->load();
 
         $this->expectException(ForeignKeyConstraintViolationException::class);
 
@@ -135,7 +135,7 @@ final class LoadCommandTest extends SymfonyTestCase
         $temporaryDataset = TemporaryDataset::minimal();
 
         // One row per statement: the city 1 is written before the city 2 that replaces it, with foreign keys enforced.
-        (new Loader(new Dataset($temporaryDataset->directory, __DIR__ . '/../../schemas'), $this->rowWriter(), new RowCaster, 1))->load();
+        new Loader(new Dataset($temporaryDataset->directory, __DIR__ . '/../../schemas'), $this->rowWriter(), new RowCaster, 1)->load();
 
         $replaced = $this->entityManager()->getRepository(City::class)->find(1);
 

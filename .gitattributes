@@ -2,6 +2,8 @@
 
 # Not part of the package archive installed by Composer. The data and the sources are.
 /.github       export-ignore
+/assets        export-ignore
+/docs          export-ignore
 /tests         export-ignore
 /scripts       export-ignore
 /.editorconfig export-ignore
@@ -17,3 +19,4 @@
 /phpstan-symfony.neon export-ignore
 /pint.json     export-ignore
 /.markdownlint.json export-ignore
+/.markdownlintignore export-ignore

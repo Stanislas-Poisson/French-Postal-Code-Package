@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<defs><linearGradient id="bn-french-postal-code-package" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10245A"/><stop offset="1" stop-color="#08122F"/></linearGradient><clipPath id="rc-french-postal-code-package"><rect width="1280" height="640" rx="32"/></clipPath></defs>
+<g clip-path="url(#rc-french-postal-code-package)">
+<rect width="1280" height="640" fill="url(#bn-french-postal-code-package)"/>
+<ellipse cx="640" cy="-200" rx="900" ry="320" fill="#FFFFFF" fill-opacity=".09"/>
+<g transform="matrix(0.5,0,0,0.5,120,160)">
+<defs><linearGradient id="bg-fpc-package" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient><clipPath id="clip-fpc-package"><path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z"/></clipPath></defs>
+<path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z" fill="url(#bg-fpc-package)"/>
+<g clip-path="url(#clip-fpc-package)"><ellipse cx="256" cy="-120" rx="380" ry="260" fill="#FFFFFF" fill-opacity=".10"/></g>
+<path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="4" transform="translate(2 2) scale(.992)"/>
+<rect x="64" y="64" width="384" height="398" rx="96" fill="#000000" fill-opacity=".14"/>
+<rect x="64" y="64" width="384" height="384" rx="96" fill="#FFFFFF" fill-opacity=".20" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/>
+<defs><clipPath id="cf-fpc-package"><path transform="translate(256 253) scale(0.84) translate(-256 -253) translate(256 196) scale(0.74) translate(-256 -232)" d="M278.8,54.2L298.7,66.6L327.2,85.2L345.7,91.4L372.7,118.3L386.9,120.4L441.0,140.2L423.9,196.9L404.0,209.3L381.2,252.7L405.4,267.1L406.8,300.2L405.4,333.3L421.1,354.0L401.2,378.8L361.3,376.7L335.7,370.5L295.8,385.0L293.0,409.8L261.7,409.8L227.5,395.3L187.7,385.0L156.4,370.5L173.5,320.9L173.5,279.5L153.5,238.2L136.5,213.4L116.5,194.8L85.2,188.6L72.4,180.3L71.0,159.6L108.0,145.2L145.0,153.4L163.5,153.4L153.5,126.6L170.6,110.0L176.3,124.5L210.5,118.3L241.8,97.6L253.2,64.5Z"/></clipPath><clipPath id="cq-fpc-package"><path transform="translate(256 253) scale(0.84) translate(-256 -253)" d="M136,236L256,306L256,406L136,336Z"/><path transform="translate(256 253) scale(0.84) translate(-256 -253)" d="M256,306L376,236L376,336L256,406Z"/></clipPath></defs><g transform="translate(256 253) scale(0.84) translate(-256 -253)"><path d="M136,236L256,166L376,236" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/></g><g clip-path="url(#cf-fpc-package)"><path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z" fill="url(#bg-fpc-package)"/>
+<g clip-path="url(#clip-fpc-package)"><ellipse cx="256" cy="-120" rx="380" ry="260" fill="#FFFFFF" fill-opacity=".10"/></g>
+<path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="4" transform="translate(2 2) scale(.992)"/>
+<rect x="64" y="64" width="384" height="398" rx="96" fill="#000000" fill-opacity=".14"/>
+<rect x="64" y="64" width="384" height="384" rx="96" fill="#FFFFFF" fill-opacity=".20" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/>
+
+</g><g transform="translate(256 253) scale(0.84) translate(-256 -253)"><g transform="translate(256 196) scale(0.74) translate(-256 -232)"><path d="M278.8,54.2L298.7,66.6L327.2,85.2L345.7,91.4L372.7,118.3L386.9,120.4L441.0,140.2L423.9,196.9L404.0,209.3L381.2,252.7L405.4,267.1L406.8,300.2L405.4,333.3L421.1,354.0L401.2,378.8L361.3,376.7L335.7,370.5L295.8,385.0L293.0,409.8L261.7,409.8L227.5,395.3L187.7,385.0L156.4,370.5L173.5,320.9L173.5,279.5L153.5,238.2L136.5,213.4L116.5,194.8L85.2,188.6L72.4,180.3L71.0,159.6L108.0,145.2L145.0,153.4L163.5,153.4L153.5,126.6L170.6,110.0L176.3,124.5L210.5,118.3L241.8,97.6L253.2,64.5Z" fill="#FFFFFF" fill-opacity=".30" stroke="#FFFFFF" stroke-width="20.3" stroke-linecap="round" stroke-linejoin="round"/></g></g><g clip-path="url(#cq-fpc-package)"><path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z" fill="url(#bg-fpc-package)"/>
+<g clip-path="url(#clip-fpc-package)"><ellipse cx="256" cy="-120" rx="380" ry="260" fill="#FFFFFF" fill-opacity=".10"/></g>
+<path d="M512,112C512,50 462,0 400,0H112C50,0 0,50 0,112V400C0,462 50,512 112,512H400C462,512 512,462 512,400Z" fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="4" transform="translate(2 2) scale(.992)"/>
+<rect x="64" y="64" width="384" height="398" rx="96" fill="#000000" fill-opacity=".14"/>
+<rect x="64" y="64" width="384" height="384" rx="96" fill="#FFFFFF" fill-opacity=".20" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="3"/>
+
+</g><g transform="translate(256 253) scale(0.84) translate(-256 -253)"><path d="M136,236L256,306L256,406L136,336Z" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><path d="M256,306L376,236L376,336L256,406Z" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><path d="M136,236L256,306L376,236" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<text x="440" y="270" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-weight="700" font-size="44" fill="#FFFFFF">French Postal Code Package</text>
+<text x="444" y="340" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">The postal codes of France with a GPS point</text>
+<text x="444" y="380" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">each, as data, Laravel models and Symfony</text>
+<text x="444" y="420" font-family="'Segoe UI', 'DejaVu Sans', sans-serif" font-size="30" fill="#FFFFFF" fill-opacity=".85">entities that an address can point to.</text>
+<rect x="120" y="458" width="195" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="217.5" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Open data</text>
+<rect x="331" y="458" width="242" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="452" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Postal codes</text>
+<rect x="589" y="458" width="102" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="640" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">GPS</text>
+<rect x="707" y="458" width="164" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="789" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Laravel</text>
+<rect x="887" y="458" width="164" height="52" rx="26" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".40" stroke-width="2"/><text x="969" y="493" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#FFFFFF">Symfony</text>
+</g>
+<rect x="2" y="2" width="1276" height="636" rx="30" fill="none" stroke="#94A3B8" stroke-opacity=".55" stroke-width="4"/>
+</svg>
