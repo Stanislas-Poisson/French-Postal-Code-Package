@@ -51,7 +51,7 @@ final class DbalRowWriterTest extends TestCase
     public function it_counts_zero_when_the_database_answers_nothing_usable(): void
     {
         $connection = $this->connection(new SQLitePlatform);
-        $connection->method('fetchOne')->willReturn(false);
+        $connection->expects($this->once())->method('fetchOne')->willReturn(false);
 
         self::assertSame(0, new DbalRowWriter($connection, 'french_')->count('cities'));
     }
@@ -62,7 +62,10 @@ final class DbalRowWriterTest extends TestCase
         $this->expectException(LogicException::class);
         $this->expectExceptionMessage('is not supported');
 
-        new DbalRowWriter($this->connection(new SQLServerPlatform), 'french_')->upsert('regions', [['id' => 1]], []);
+        $connection = $this->connection(new SQLServerPlatform);
+        $connection->expects($this->never())->method('executeStatement');
+
+        new DbalRowWriter($connection, 'french_')->upsert('regions', [['id' => 1]], []);
     }
 
     #[Test]
