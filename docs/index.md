@@ -6,7 +6,7 @@ hero:
   actions:
     - theme: brand
       text: Get started
-      link: /guide/readme
+      link: /guide/getting-started
     - theme: alt
       text: Reference
       link: /reference/

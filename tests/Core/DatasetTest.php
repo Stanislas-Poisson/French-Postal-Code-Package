@@ -18,7 +18,7 @@ final class DatasetTest extends TestCase
     {
         $temporaryDataset = TemporaryDataset::minimal()->write('regions.schema.json', '{}');
 
-        self::assertSame([], (new Dataset($temporaryDataset->directory, $temporaryDataset->directory))->types('regions'));
+        self::assertSame([], new Dataset($temporaryDataset->directory, $temporaryDataset->directory)->types('regions'));
     }
 
     #[Test]
@@ -32,7 +32,7 @@ final class DatasetTest extends TestCase
     {
         $temporaryDataset = TemporaryDataset::minimal();
 
-        self::assertNull((new Dataset($temporaryDataset->directory))->release());
+        self::assertNull(new Dataset($temporaryDataset->directory)->release());
     }
 
     #[Test]
@@ -117,7 +117,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('manifest.json" cannot be read');
 
-        (new Dataset((new TemporaryDataset)->directory))->manifest();
+        new Dataset((new TemporaryDataset)->directory)->manifest();
     }
 
     #[Test]
@@ -130,7 +130,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('The columns of "regions" are [id, name], the manifest announces [id, code]');
 
-        iterator_to_array((new Dataset($temporaryDataset->directory))->rows('regions'));
+        iterator_to_array(new Dataset($temporaryDataset->directory)->rows('regions'));
     }
 
     #[Test]
@@ -141,7 +141,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('The manifest of the data is invalid');
 
-        (new Dataset($temporaryDataset->directory))->manifest();
+        new Dataset($temporaryDataset->directory)->manifest();
     }
 
     #[Test]
@@ -152,7 +152,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('the table "departments" is missing');
 
-        (new Dataset($temporaryDataset->directory))->count('departments');
+        new Dataset($temporaryDataset->directory)->count('departments');
     }
 
     #[Test]
@@ -163,7 +163,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('"generated_at" and "tables" are expected');
 
-        (new Dataset($temporaryDataset->directory))->manifest();
+        new Dataset($temporaryDataset->directory)->manifest();
     }
 
     #[Test]
@@ -174,7 +174,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('"builder_release" must be a string');
 
-        (new Dataset($temporaryDataset->directory))->manifest();
+        new Dataset($temporaryDataset->directory)->manifest();
     }
 
     #[Test]
@@ -187,7 +187,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('Line 3 of "regions" has 1 fields, 2 expected');
 
-        iterator_to_array((new Dataset($temporaryDataset->directory))->rows('regions'));
+        iterator_to_array(new Dataset($temporaryDataset->directory)->rows('regions'));
     }
 
     #[Test]
@@ -198,7 +198,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('the schema of "regions" is invalid');
 
-        (new Dataset($temporaryDataset->directory, $temporaryDataset->directory))->types('regions');
+        new Dataset($temporaryDataset->directory, $temporaryDataset->directory)->types('regions');
     }
 
     #[Test]
@@ -209,7 +209,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('regions.csv" cannot be read');
 
-        iterator_to_array((new Dataset($temporaryDataset->directory))->rows('regions'));
+        iterator_to_array(new Dataset($temporaryDataset->directory)->rows('regions'));
     }
 
     #[Test]
@@ -220,7 +220,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('regions.schema.json" cannot be read');
 
-        (new Dataset($temporaryDataset->directory, $temporaryDataset->directory))->types('regions');
+        new Dataset($temporaryDataset->directory, $temporaryDataset->directory)->types('regions');
     }
 
     #[Test]
@@ -233,7 +233,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('"regions" holds 2 rows, the manifest announces 3');
 
-        iterator_to_array((new Dataset($temporaryDataset->directory))->rows('regions'));
+        iterator_to_array(new Dataset($temporaryDataset->directory)->rows('regions'));
     }
 
     #[Test]
@@ -246,7 +246,7 @@ final class DatasetTest extends TestCase
         $this->expectException(DatasetException::class);
         $this->expectExceptionMessage('The columns of "regions" are []');
 
-        iterator_to_array((new Dataset($temporaryDataset->directory))->rows('regions'));
+        iterator_to_array(new Dataset($temporaryDataset->directory)->rows('regions'));
     }
 
     #[Test]
@@ -265,7 +265,7 @@ final class DatasetTest extends TestCase
             ->manifest(['regions' => ['rows' => 2, 'columns' => ['id', 'name']]])
             ->write('regions.csv', "id,name\n1,\"Bourgogne, Franche-Comté\"\n\n2,\n");
 
-        $rows = iterator_to_array((new Dataset($temporaryDataset->directory))->rows('regions'), false);
+        $rows = iterator_to_array(new Dataset($temporaryDataset->directory)->rows('regions'), false);
 
         self::assertSame('Bourgogne, Franche-Comté', $rows[0]['name']);
         self::assertNull($rows[1]['name']);
